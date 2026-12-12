@@ -1,10 +1,10 @@
 # InkOS Package
 
 Generated from private repo: Misaka009982/inkos
-Built at: 2026-12-11T06:49:08Z
+Built at: 2026-12-12T18:46:22Z
 
 Packages:
-../package-repo/packages/misaka009982-inkos-1.15.15.tgz
+../package-repo/packages/misaka009982-inkos-1.15.16.tgz
 ../package-repo/packages/misaka009982-inkos-latest.tgz
 
 ## 按需安装
