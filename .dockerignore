@@ -17,9 +17,6 @@ node_modules/
 .env*.local
 .env.development
 .env.test
-.dev.vars*
-.wrangler/
-.netlify/
 
 # 日志
 *.log
