@@ -22,7 +22,7 @@ jobs:
         run: |
           set -euo pipefail
           API="https://api.github.com/repos/router-for-me/CLIProxyAPI/releases/latest"
-          JSON="$(curl -fsSL "$API")"
+          JSON="$(curl -fsSL --retry 3 -H "Authorization: Bearer ${{ github.token }}" "$API")"
           TAG="$(echo "$JSON" | jq -r '.tag_name')"
 
           URL_AMD64="$(echo "$JSON" | jq -r '.assets[]|select((.name|test("linux_amd64\\.tar\\.gz$")) and (.name|contains("no-plugin")|not))|.browser_download_url'|head -n1)"
